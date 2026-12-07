@@ -1,23 +1,5 @@
 [
   {
-    "title": "Patient-Specific Registration of Segmental Jeopardy and Viability: Novel Method to Guide Revascularization in Ischemic Cardiomyopathy.",
-    "journal": "JACC. Cardiovascular imaging",
-    "authors": "Abdaem et al.",
-    "year": "2026",
-    "pmid": "41528297",
-    "doi": "10.1016/j.jcmg.2025.11.009",
-    "author": "James White"
-  },
-  {
-    "title": "Interventional MRI-Guided Ablation of Left Ventricular Tachycardia.",
-    "journal": "Circulation",
-    "authors": "Hopman et al.",
-    "year": "2026",
-    "pmid": "41979450",
-    "doi": "10.1161/CIRCULATIONAHA.126.080380",
-    "author": "Marco Gotte"
-  },
-  {
     "title": "Predictors of Long-Term Outcomes in Hypertrophic Cardiomyopathy: The NHLBI HCM Registry.",
     "journal": "JAMA",
     "authors": "Kramer et al.",
@@ -25,42 +7,6 @@
     "pmid": "42113540",
     "doi": "10.1001/jama.2026.5633",
     "author": "James White"
-  },
-  {
-    "title": "Method-Dependent Variability in Late Gadolinium Enhancement Quantification Before and After Left Atrial Ablation.",
-    "journal": "Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance",
-    "authors": "van Pouderoijen et al.",
-    "year": "2026",
-    "pmid": "42264304",
-    "doi": "10.1016/j.jocmr.2026.102759",
-    "author": "Marco Gotte"
-  },
-  {
-    "title": "Diffusion tensor cardiovascular magnetic resonance differentiates pediatric dilated and hypertrophic cardiomyopathies.",
-    "journal": "European journal of radiology",
-    "authors": "Ju&#xe1;rez et al.",
-    "year": "2026",
-    "pmid": "42320145",
-    "doi": "10.1016/j.ejrad.2026.113026",
-    "author": "Julio Garcia Flores"
-  },
-  {
-    "title": "Multimodality approach to the no-entry ventricle for VT ablation: first European experience of the RA-to-LV percutaneous access-a case report.",
-    "journal": "European heart journal. Case reports",
-    "authors": "Sana&#xfa; et al.",
-    "year": "2026",
-    "pmid": "42326037",
-    "doi": "10.1093/ehjcr/ytag384",
-    "author": "Julio Garcia Flores"
-  },
-  {
-    "title": "Determinants of Impaired Left Atrial Hemodynamics in Paroxysmal Atrial Fibrillation: A 4D Flow MRI Study.",
-    "journal": "Journal of imaging",
-    "authors": "Hassan et al.",
-    "year": "2026",
-    "pmid": "42346885",
-    "doi": "10.3390/jimaging12060222",
-    "author": "Julio Garcia Flores"
   },
   {
     "title": "Interventional cardiac magnetic resonance-guided flutter ablation: Technical evolution and procedural insights from early clinical use.",
@@ -88,24 +34,6 @@
     "pmid": "42488165",
     "doi": "10.1016/j.hroo.2026.03.035",
     "author": "Marco Gotte"
-  },
-  {
-    "title": "AdaPR: Adaptive Plane Reformatting for 4D flow MRI using deep reinforcement learning.",
-    "journal": "Computer methods and programs in biomedicine",
-    "authors": "Bisbal et al.",
-    "year": "2026",
-    "pmid": "42508268",
-    "doi": "10.1016/j.cmpb.2026.109546",
-    "author": "Julio Garcia Flores"
-  },
-  {
-    "title": "4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations.",
-    "journal": "Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance",
-    "authors": "Garcia et al.",
-    "year": "2026",
-    "pmid": "42612801",
-    "doi": "10.1016/j.jocmr.2026.102789",
-    "author": "Julio Garcia Flores"
   },
   {
     "title": "Right atrial cardiomyopathy assessed by late gadolinium enhancement cardiac magnetic resonance imaging after pulmonary vein isolation in patients with atrial fibrillation.",
@@ -141,15 +69,6 @@
     "year": "2021",
     "pmid": "34190185",
     "doi": "10.1097/MD.0000000000026518",
-    "author": "Hourieh Jamalidinan"
-  },
-  {
-    "title": "Four-dimensional-flow Magnetic Resonance Imaging of the Aortic Valve and Thoracic Aorta.",
-    "journal": "Radiologic clinics of North America",
-    "authors": "Jamalidinan et al.",
-    "year": "2020",
-    "pmid": "32471542",
-    "doi": "10.1016/j.rcl.2020.02.008",
     "author": "Hourieh Jamalidinan"
   }
 ]
