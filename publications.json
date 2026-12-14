@@ -1,12 +1,30 @@
 [
   {
-    "title": "Predictors of Long-Term Outcomes in Hypertrophic Cardiomyopathy: The NHLBI HCM Registry.",
-    "journal": "JAMA",
-    "authors": "Kramer et al.",
+    "title": "Patient-Specific Registration of Segmental Jeopardy and Viability: Novel Method to Guide Revascularization in Ischemic Cardiomyopathy.",
+    "journal": "JACC. Cardiovascular imaging",
+    "authors": "Abdaem et al.",
     "year": "2026",
-    "pmid": "42113540",
-    "doi": "10.1001/jama.2026.5633",
+    "pmid": "41528297",
+    "doi": "10.1016/j.jcmg.2025.11.009",
     "author": "James White"
+  },
+  {
+    "title": "Interventional MRI-Guided Ablation of Left Ventricular Tachycardia.",
+    "journal": "Circulation",
+    "authors": "Hopman et al.",
+    "year": "2026",
+    "pmid": "41979450",
+    "doi": "10.1161/CIRCULATIONAHA.126.080380",
+    "author": "Marco Gotte"
+  },
+  {
+    "title": "Method-dependent variability in late gadolinium enhancement quantification before and after left atrial ablation.",
+    "journal": "Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance",
+    "authors": "van Pouderoijen et al.",
+    "year": "2026",
+    "pmid": "42264304",
+    "doi": "10.1016/j.jocmr.2026.102759",
+    "author": "Marco Gotte"
   },
   {
     "title": "Interventional cardiac magnetic resonance-guided flutter ablation: Technical evolution and procedural insights from early clinical use.",
@@ -34,6 +52,15 @@
     "pmid": "42488165",
     "doi": "10.1016/j.hroo.2026.03.035",
     "author": "Marco Gotte"
+  },
+  {
+    "title": "Four-dimensional flow cardiac magnetic resonance postprocessing in congenital heart disease: Society for Cardiovascular Magnetic Resonance Fostering Liaisons and Interactions with Industry for Congenital Cardiovascular Magnetic Resonance workgroup recommendations.",
+    "journal": "Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance",
+    "authors": "Garcia et al.",
+    "year": "2026",
+    "pmid": "42612801",
+    "doi": "10.1016/j.jocmr.2026.102789",
+    "author": "Julio Garcia Flores"
   },
   {
     "title": "Right atrial cardiomyopathy assessed by late gadolinium enhancement cardiac magnetic resonance imaging after pulmonary vein isolation in patients with atrial fibrillation.",
